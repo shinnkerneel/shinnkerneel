@@ -3,33 +3,14 @@
 <h2 align="center">👋 About Me</h2>
 
 <p align="center">
-  Hello! I am <b>0xShinn</b>, a <b>Cybersecurity</b> student focused on <b>Backend Development</b>.<br />
-  I enjoy building secure, scalable, and well-structured applications, combining backend engineering with clean code practices and a security-first mindset.
+  Hello! I am <b>0xShinn</b>, a student focused on <b>Backend Development</b>.<br />
+  I enjoy building scalable and well-structured applications, combining backend engineering with clean code practices.
 </p>
 
 <h2 align="center">🎯 Currently Interested In</h2>
 
 <p align="center">
   🛡️ <b>Cyber Security Engineer</b>
-</p>
-
-<h2 align="center">🏅 Certifications Roadmap</h2>
-
-<p align="center">
-  <b>CCNA</b> <i>(in progress)</i><br />
-  │<br />
-  ▼<br />
-  <b>Security+</b> <i>(in progress)</i><br />
-  │<br />
-  ▼<br />
-  <b>SC-500</b> <i>(in progress)</i><br />
-  │<br />
-  ▼<br />
-  <b>CISSP</b> <i>(in progress)</i><br />
-  │<br />
-  ▼<br />
-  <b>Training for advanced technical skills</b><br />
-  SANS SEC530
 </p>
 
 <h2 align="center">📚 Education</h2>
