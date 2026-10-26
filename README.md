@@ -7,20 +7,11 @@
   I enjoy building scalable and well-structured applications, combining backend engineering with clean code practices.
 </p>
 
-<h2 align="center">🎯 Currently Interested In</h2>
-
-<p align="center">
-  🛡️ <b>Cyber Security Engineer</b>
-</p>
-
 <h2 align="center">📚 Education</h2>
 
 <p align="center">
   🎓 <b>Cybersecurity Technologist</b><br />
   2025 – 2027 <i>(5 semesters)</i><br /><br />
-  🎓 <b>Master's Degree in Computer Science</b><br />
-  2028 – 2030 <i>(4 semesters)</i>
-</p>
 
 <h2 align="center">🧑‍💻 Profile & Preferences</h2>
 
